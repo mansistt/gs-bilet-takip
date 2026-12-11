@@ -1,0 +1,67 @@
+name: Galatasaray Öncelikli Bilet Takip
+
+on:
+  schedule:
+    # Her 10 dakikada bir :00, :10, :20, :30, :40, :50 dakikalarında kontrol eder
+    - cron: "0,10,20,30,40,50 * * * *"
+  workflow_dispatch:
+    inputs:
+      test_email:
+        description: "SMTP ayarlarını doğrulamak için test e-postası gönder"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gs-bilet-takip
+  cancel-in-progress: false
+
+jobs:
+  check-tickets:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Test e-postası gönder (isteğe bağlı)
+        if: ${{ inputs.test_email == true }}
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
+        run: python monitor.py --test-email
+
+      - name: Bilet duyurularını kontrol et
+        if: ${{ inputs.test_email != true }}
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
+          # MATCH_MODE: "priority" (sadece öncelikli bilet) veya "all_tickets" (tüm bilet duyuruları)
+          MATCH_MODE: "priority"
+          # FOOTBALL_ONLY: "true" yaparsanız basketbol/voleybol duyurularını atlar
+          FOOTBALL_ONLY: "false"
+        run: python monitor.py
+
+      - name: Görülen duyuruları (state.json) kaydet
+        if: ${{ inputs.test_email != true }}
+        run: |
+          if [ -n "$(git status --porcelain state.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add state.json
+            git commit -m "chore: update seen ticket announcements"
+            git push
+          fi
