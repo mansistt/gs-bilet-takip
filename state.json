@@ -1,4 +1,60 @@
 {
-  "initialized": false,
-  "seen": {}
+  "initialized": true,
+  "seen": {
+    "https://www.galatasaray.org/haber/basketbol/erkek-basketbol/vefat-ve-bassagligi/61566": {
+      "title": "Vefat ve Başsağlığı",
+      "first_seen": "2026-12-11T11:03:31.868763+00:00",
+      "notified": false
+    },
+    "https://www.galatasaray.org/haber/basketbol/erkek-basketbol/tofas-59-68-galatasaray-mct-technic/61559": {
+      "title": "Tofaş 59-68 Galatasaray MCT Technic",
+      "first_seen": "2026-12-11T11:03:31.868763+00:00",
+      "notified": false
+    },
+    "https://www.galatasaray.org/haber/basketbol/erkek-basketbol/anadolu-efes-maci-biletleri-satisa-cikti/61540": {
+      "title": "Anadolu Efes maçı biletleri satışa çıktı!",
+      "first_seen": "2026-12-11T11:03:31.868763+00:00",
+      "notified": false
+    },
+    "https://www.galatasaray.org/haber/basketbol/erkek-basketbol/maca-dogru-tofas-galatasaray-mct-technic/61535": {
+      "title": "Maça Doğru | TOFAŞ - Galatasaray MCT Technic",
+      "first_seen": "2026-12-11T11:03:31.868763+00:00",
+      "notified": false
+    },
+    "https://www.galatasaray.org/haber/basketbol/erkek-basketbol/galatasaray-mct-technic-81-64-aliaga-petkim-spor/61446": {
+      "title": "Galatasaray MCT Technic 81-64 Aliağa Petkim Spor",
+      "first_seen": "2026-12-11T11:03:31.868763+00:00",
+      "notified": false
+    },
+    "https://www.galatasaray.org/haber/basketbol/erkek-basketbol/maca-dogru-galatasaray-mct-technic-aliaga-petkim-spor/61423": {
+      "title": "Maça Doğru | Galatasaray MCT Technic - Aliağa Petkim Spor",
+      "first_seen": "2026-12-11T11:03:31.868763+00:00",
+      "notified": false
+    },
+    "https://www.galatasaray.org/haber/basketbol/erkek-basketbol/aliaga-petkim-spor-maci-biletleri-satisa-cikti/61405": {
+      "title": "Aliağa Petkim Spor maçı biletleri satışa çıktı!",
+      "first_seen": "2026-12-11T11:03:31.868763+00:00",
+      "notified": false
+    },
+    "https://www.galatasaray.org/haber/basketbol/erkek-basketbol/galatasaray-mct-technic-88-81-legia-varsova/61403": {
+      "title": "Galatasaray MCT Technic 88-81 Legia Varşova",
+      "first_seen": "2026-12-11T11:03:31.868763+00:00",
+      "notified": false
+    },
+    "https://www.galatasaray.org/haber/basketbol/erkek-basketbol/maca-dogru-galatasaray-mct-technic-legia-varsova/61393": {
+      "title": "Maça Doğru | Galatasaray MCT Technic - Legia Varşova",
+      "first_seen": "2026-12-11T11:03:31.868763+00:00",
+      "notified": false
+    },
+    "https://www.galatasaray.org/haber/basketbol/erkek-basketbol/biotekno-korfez-basket-82-81-galatasaray-mct-technic/61382": {
+      "title": "Biotekno Körfez Basket 82-81 Galatasaray MCT Technic",
+      "first_seen": "2026-12-11T11:03:31.868763+00:00",
+      "notified": false
+    },
+    "https://www.galatasaray.org/haber/kulup/gsplus-nasil-indirilir/57866": {
+      "title": "GSPlus",
+      "first_seen": "2026-12-11T11:03:31.868763+00:00",
+      "notified": false
+    }
+  }
 }
