@@ -75,6 +75,22 @@
       "title": "SIG Strasbourg 88-95 Galatasaray MCT Technic - GALATASARAY.ORG",
       "first_seen": "2026-12-16T04:59:47.762677+00:00",
       "notified": false
+    },
+    "https://www.galatasaray.org/haber/basketbol/erkek-basketbol/cibona-maci-biletleri-satisa-cikti/61650": {
+      "title": "Cibona maçı biletleri satışa çıktı - GALATASARAY.ORG",
+      "first_seen": "2026-12-16T16:20:06.445816+00:00",
+      "notified": false
+    },
+    "https://www.galatasaray.org/haber/futbol/biletler/corendon-alanyaspor-maci-biletleri-satista/61637": {
+      "title": "Corendon Alanyaspor maçı biletleri satışta - GALATASARAY.ORG",
+      "first_seen": "2026-12-16T16:20:06.445816+00:00",
+      "notified": true
+    },
+    "https://www.galatasaray.org/haber/ali-sami-yen-spor-kompleksi-rams-park/alanyaspor-maci-gazi-ve-engelli-taraftar-bilet-basvurusu/61638": {
+      "title": "Alanyaspor maçı gazi ve engelli taraftar...",
+      "first_seen": "2026-12-16T16:20:06.445816+00:00",
+      "notified": false
     }
-  }
+  },
+  "reminders": []
 }
