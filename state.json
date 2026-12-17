@@ -90,6 +90,16 @@
       "title": "Alanyaspor maçı gazi ve engelli taraftar...",
       "first_seen": "2026-12-16T16:20:06.445816+00:00",
       "notified": false
+    },
+    "https://www.galatasaray.org/haber/voleybol/kadin-voleybol/thy-maci-biletleri-satisa-cikti/61656": {
+      "title": "THY maçı biletleri satışa çıktı! - GALATASARAY.ORG",
+      "first_seen": "2026-12-17T16:34:40.325635+00:00",
+      "notified": true
+    },
+    "https://www.galatasaray.org/haber/basketbol/kadin-basketbol/turkiye-kupasi-dortlu-final-biletleri-satisa-cikti/61658": {
+      "title": "Türkiye Kupası Dörtlü Final biletleri satışa çıktı! - GALATASARAY.ORG",
+      "first_seen": "2026-12-17T16:34:40.325635+00:00",
+      "notified": false
     }
   },
   "reminders": []
