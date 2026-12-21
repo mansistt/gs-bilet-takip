@@ -110,6 +110,16 @@
       "title": "Muşspor maçı biletleri öncelikli olarak satışta - GALATASARAY.ORG",
       "first_seen": "2026-12-20T13:11:14.139208+00:00",
       "notified": true
+    },
+    "https://www.galatasaray.org/haber/futbol/biletler/musspor-maci-biletleri-satista/61682": {
+      "title": "Muşspor maçı biletleri satışta - GALATASARAY.ORG",
+      "first_seen": "2026-12-21T15:59:36.845405+00:00",
+      "notified": false
+    },
+    "https://www.galatasaray.org/haber/voleybol/erkek-voleybol/altekma-macinin-biletleri-satisa-sunuldu/61688": {
+      "title": "Altekma maçının biletleri satışa sunuldu - GALATASARAY.ORG",
+      "first_seen": "2026-12-21T15:59:36.845405+00:00",
+      "notified": true
     }
   },
   "reminders": []
